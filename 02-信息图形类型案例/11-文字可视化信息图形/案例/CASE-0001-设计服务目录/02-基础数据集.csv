@@ -1,0 +1,20 @@
+item_id,category_id,category,service,category_order,item_order
+S1-1,C1,BRANDING,Branding development,1,1
+S1-2,C1,BRANDING,Identity,1,2
+S1-3,C1,BRANDING,Digital identity,1,3
+S1-4,C1,BRANDING,Naming,1,4
+S1-5,C1,BRANDING,Design support,1,5
+S1-6,C1,BRANDING,Development of branded products,1,6
+S2-1,C2,TYPOGRAPHY,Promotional materials,2,1
+S2-2,C2,TYPOGRAPHY,Letterheads,2,2
+S2-3,C2,TYPOGRAPHY,Design of signs and complex structures,2,3
+S2-4,C2,TYPOGRAPHY,Layouts,2,4
+S3-1,C3,PACKAGING,Packaging development,3,1
+S3-2,C3,PACKAGING,Packaging adaptation,3,2
+S4-1,C4,CONTENT,Illustration,4,1
+S4-2,C4,CONTENT,SMM design,4,2
+S4-3,C4,CONTENT,Character,4,3
+S5-1,C5,PRESENTATIONS,Small presentation,5,1
+S5-2,C5,PRESENTATIONS,Medium size presentation,5,2
+S5-3,C5,PRESENTATIONS,Large presentation,5,3
+S5-4,C5,PRESENTATIONS,Interactive presentation,5,4
