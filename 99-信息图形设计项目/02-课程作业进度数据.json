@@ -1,0 +1,634 @@
+{
+  "updated_at": "2026-12-18 12:35:42 UTC",
+  "head_sha": "20d93a9c19fa308bd5c73245fc8896f45c6c4127",
+  "summary": {
+    "required_new_cases": 32,
+    "infographic": {
+      "target": 34,
+      "candidates": 28,
+      "missing_by_type": 7,
+      "csv_missing": 15
+    },
+    "isotype": {
+      "target": 5,
+      "legacy_drafts": 4,
+      "additional_cases_needed": 1
+    },
+    "gestalt": {
+      "target": 24,
+      "formal_recognized": 0,
+      "needed": 24
+    },
+    "final_project": {
+      "target": 1,
+      "project_directories": 0
+    }
+  },
+  "infographic_types": [
+    {
+      "name": "01-混合型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "02-文本型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "03-时间轴型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "04-示意图型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "05-流程图型信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "06-比较型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "07-地标型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "08-图片式信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "09-层级型信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "10-单一图表型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "11-文字可视化信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "12-解剖型信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "13-视觉简历型信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "14-手稿型信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "15-编年图与编目混合型信息图形",
+      "total": 2,
+      "need": 0,
+      "note": "数量已够"
+    },
+    {
+      "name": "16-三维信息图形",
+      "total": 1,
+      "need": 1,
+      "note": "缺案例2"
+    },
+    {
+      "name": "17-词云图信息图形",
+      "total": 3,
+      "need": 0,
+      "note": "数量已够（多 1 个）"
+    }
+  ],
+  "infographic_cases": [
+    {
+      "type": "01-混合型信息图形",
+      "number": 1,
+      "name": "CASE-0001-咖啡店一站式咨询服务信息图",
+      "folder": "02-信息图形类型案例/01-混合型信息图形/案例/CASE-0001-咖啡店一站式咨询服务信息图",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "01-混合型信息图形",
+      "number": 2,
+      "name": "CASE-0002-特朗普的胜选之路",
+      "folder": "02-信息图形类型案例/01-混合型信息图形/案例/CASE-0002-特朗普的胜选之路",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "02-文本型信息图形",
+      "number": 1,
+      "name": "CASE-0001-现代技术对年轻一代的影响",
+      "folder": "02-信息图形类型案例/02-文本型信息图形/案例/CASE-0001-现代技术对年轻一代的影响",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "02-文本型信息图形",
+      "number": 2,
+      "name": "CASE-0002-Over-Thinking",
+      "folder": "02-信息图形类型案例/02-文本型信息图形/案例/CASE-0002-Over-Thinking",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "03-时间轴型信息图形",
+      "number": 1,
+      "name": "CASE-0001-电磁学发展史",
+      "folder": "02-信息图形类型案例/03-时间轴型信息图形/案例/CASE-0001-电磁学发展史",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "03-时间轴型信息图形",
+      "number": 2,
+      "name": "CASE-0002-内燃机的发展历史",
+      "folder": "02-信息图形类型案例/03-时间轴型信息图形/案例/CASE-0002-内燃机的发展历史",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "04-示意图型信息图形",
+      "number": 1,
+      "name": "CASE-0001-越南肉丸米粉-Bún-mọc",
+      "folder": "02-信息图形类型案例/04-示意图型信息图形/案例/CASE-0001-越南肉丸米粉-Bún-mọc",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "04-示意图型信息图形",
+      "number": 2,
+      "name": "案例2",
+      "folder": "02-信息图形类型案例/04-示意图型信息图形",
+      "issues": [
+        "整个 CASE 标准档案（7份 MD＋数据 CSV）",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "05-流程图型信息图形",
+      "number": 1,
+      "name": "CASE-0001-HOW-TO-INTERNATIONAL",
+      "folder": "02-信息图形类型案例/05-流程图型信息图形/案例/CASE-0001-HOW-TO-INTERNATIONAL",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "06-比较型信息图形",
+      "number": 1,
+      "name": "CASE-0001-Home-economics",
+      "folder": "02-信息图形类型案例/06-比较型信息图形/案例/CASE-0001-Home-economics",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "06-比较型信息图形",
+      "number": 2,
+      "name": "CASE-0002-西班牙大学讲席教授的性别比例对比",
+      "folder": "02-信息图形类型案例/06-比较型信息图形/案例/CASE-0002-西班牙大学讲席教授的性别比例对比",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "07-地标型信息图形",
+      "number": 1,
+      "name": "CASE-0001-圣米格尔德阿连德城市导览地图",
+      "folder": "02-信息图形类型案例/07-地标型信息图形/案例/CASE-0001-圣米格尔德阿连德城市导览地图",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "07-地标型信息图形",
+      "number": 2,
+      "name": "CASE-0002-MOMO-Coffee「Ruta-del-Artista-·-Colonia",
+      "folder": "02-信息图形类型案例/07-地标型信息图形/案例/CASE-0002-MOMO-Coffee「Ruta-del-Artista-·-Colonia",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "08-图片式信息图形",
+      "number": 1,
+      "name": "CASE-0001-PULLING-RANK",
+      "folder": "02-信息图形类型案例/08-图片式信息图形/案例/CASE-0001-PULLING-RANK",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "08-图片式信息图形",
+      "number": 2,
+      "name": "案例2",
+      "folder": "02-信息图形类型案例/08-图片式信息图形",
+      "issues": [
+        "整个 CASE 标准档案（7份 MD＋数据 CSV）",
+        "无本地图：需补作品图片或在 00 说明官方外链"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "09-层级型信息图形",
+      "number": 1,
+      "name": "CASE-0001-AI与爱情",
+      "folder": "02-信息图形类型案例/09-层级型信息图形/案例/CASE-0001-AI与爱情",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "10-单一图表型信息图形",
+      "number": 1,
+      "name": "CASE-0001-Calling-the-Shots",
+      "folder": "02-信息图形类型案例/10-单一图表型信息图形/案例/CASE-0001-Calling-the-Shots",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "10-单一图表型信息图形",
+      "number": 2,
+      "name": "CASE-0002-THE-REVENUE-CHAMPIONS",
+      "folder": "02-信息图形类型案例/10-单一图表型信息图形/案例/CASE-0002-THE-REVENUE-CHAMPIONS",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "11-文字可视化信息图形",
+      "number": 1,
+      "name": "CASE-0001-设计服务目录",
+      "folder": "02-信息图形类型案例/11-文字可视化信息图形/案例/CASE-0001-设计服务目录",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "12-解剖型信息图形",
+      "number": 1,
+      "name": "案例1",
+      "folder": "02-信息图形类型案例/12-解剖型信息图形",
+      "issues": [
+        "整个 CASE 标准档案（7份 MD＋数据 CSV）",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "13-视觉简历型信息图形",
+      "number": 1,
+      "name": "CASE-0001-Garin-Fajar-视觉简历信息图形",
+      "folder": "02-信息图形类型案例/13-视觉简历型信息图形/案例/CASE-0001-Garin-Fajar-视觉简历信息图形",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "14-手稿型信息图形",
+      "number": 1,
+      "name": "案例1",
+      "folder": "02-信息图形类型案例/14-手稿型信息图形",
+      "issues": [
+        "整个 CASE 标准档案（7份 MD＋数据 CSV）",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "15-编年图与编目混合型信息图形",
+      "number": 1,
+      "name": "CASE-0001-《萨尔瓦多·达利逝世25周年》信息图分析",
+      "folder": "02-信息图形类型案例/15-编年图与编目混合型信息图形/案例/CASE-0001-《萨尔瓦多·达利逝世25周年》信息图分析",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "15-编年图与编目混合型信息图形",
+      "number": 2,
+      "name": "CASE-0002-《MI-NOMBRE-ES-BOND,-JAMES-BOND》007系列电影",
+      "folder": "02-信息图形类型案例/15-编年图与编目混合型信息图形/案例/CASE-0002-《MI-NOMBRE-ES-BOND,-JAMES-BOND》007系列电影",
+      "issues": [
+        "缺 02-基础数据集.csv",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "16-三维信息图形",
+      "number": 1,
+      "name": "案例1",
+      "folder": "02-信息图形类型案例/16-三维信息图形",
+      "issues": [
+        "整个 CASE 标准档案（7份 MD＋数据 CSV）",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "17-词云图信息图形",
+      "number": 1,
+      "name": "CASE-0001-灯塔造型词云",
+      "folder": "02-信息图形类型案例/17-词云图信息图形/案例/CASE-0001-灯塔造型词云",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "17-词云图信息图形",
+      "number": 2,
+      "name": "CASE-0002-Le-Livre-sur-la-Place-文学书展透视造型词云",
+      "folder": "02-信息图形类型案例/17-词云图信息图形/案例/CASE-0002-Le-Livre-sur-la-Place-文学书展透视造型词云",
+      "issues": [
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": true,
+      "img": false,
+      "legacy": true
+    },
+    {
+      "type": "17-词云图信息图形",
+      "number": 3,
+      "name": "案例3",
+      "folder": "02-信息图形类型案例/17-词云图信息图形",
+      "issues": [
+        "整个 CASE 标准档案（7份 MD＋数据 CSV）",
+        "原图仍在类型目录，需核对 CASE 内同名原图/引用"
+      ],
+      "csv": false,
+      "img": false,
+      "legacy": true
+    }
+  ],
+  "isotype_drafts": [
+    {
+      "name": "CASE-0001-社会与经济图册",
+      "missing": [
+        "00-案例概览与馆藏来源.md",
+        "01-信息转译与基础逻辑分析.md",
+        "03-图符词汇与造型语法拆解.md",
+        "03-图符语义字典.csv"
+      ],
+      "note": "已存 README 研究稿，但未按老师独立案例格式建档；定量作品另需 02 统计数据和单位换算及 CSV"
+    },
+    {
+      "name": "CASE-0002-Bilston住房展览",
+      "missing": [
+        "00-案例概览与馆藏来源.md",
+        "01-信息转译与基础逻辑分析.md",
+        "03-图符词汇与造型语法拆解.md",
+        "03-图符语义字典.csv"
+      ],
+      "note": "已存 README 研究稿，但未按老师独立案例格式建档；定量作品另需 02 统计数据和单位换算及 CSV"
+    },
+    {
+      "name": "CASE-0003-地球橡胶经济图表",
+      "missing": [
+        "00-案例概览与馆藏来源.md",
+        "01-信息转译与基础逻辑分析.md",
+        "03-图符词汇与造型语法拆解.md",
+        "03-图符语义字典.csv"
+      ],
+      "note": "已存 README 研究稿，但未按老师独立案例格式建档；定量作品另需 02 统计数据和单位换算及 CSV"
+    },
+    {
+      "name": "CASE-0004-托儿所容量图表",
+      "missing": [
+        "00-案例概览与馆藏来源.md",
+        "01-信息转译与基础逻辑分析.md",
+        "03-图符词汇与造型语法拆解.md",
+        "03-图符语义字典.csv"
+      ],
+      "note": "已存 README 研究稿，但未按老师独立案例格式建档；定量作品另需 02 统计数据和单位换算及 CSV"
+    }
+  ],
+  "gestalt": [
+    {
+      "id": "G01",
+      "name": "接近律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G02",
+      "name": "相似律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G03",
+      "name": "良好连续律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G04",
+      "name": "共同命运律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G05",
+      "name": "共同区域律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G06",
+      "name": "连接律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G07",
+      "name": "同步律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G08",
+      "name": "闭合律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G09",
+      "name": "对称律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G10",
+      "name": "平行律",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G11",
+      "name": "图底关系",
+      "complete": 0,
+      "missing": 2
+    },
+    {
+      "id": "G12",
+      "name": "良好形态原则",
+      "complete": 0,
+      "missing": 2
+    }
+  ],
+  "project_requirements": [
+    [
+      "00 项目说明",
+      "00-项目说明.md：主题、受众、分类、数据及交付摘要"
+    ],
+    [
+      "01 选题调研",
+      "01-选题调研与轮盘预期.md：受众与 2–3 个参考作品"
+    ],
+    [
+      "02 数据集",
+      "基础数据集.csv＋数据字典与逻辑定稿.md＋原始资料（派生表按需）"
+    ],
+    [
+      "03 叙事与线框",
+      "叙事与编码方案.md＋黑白灰线框图＋人工结构前检表"
+    ],
+    [
+      "04 设计规范与素材",
+      "设计规范与风格母版.md＋风格试片＋数字资产＋数值/结构核对"
+    ],
+    [
+      "05 初稿与终测",
+      "初稿＋12 极人工评分 MD/CSV＋修改对比说明"
+    ],
+    [
+      "06 最终成品",
+      "高清成品图＋可编辑源文件"
+    ],
+    [
+      "07 AI 提示词日志",
+      "按阶段记录初始词、最终词、参数、修改与人工核验"
+    ]
+  ]
+}
