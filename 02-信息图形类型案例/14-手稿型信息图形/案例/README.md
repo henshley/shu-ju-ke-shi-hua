@@ -5,7 +5,7 @@
 | 全局编号 | 分项档案（00 概览） | 完整原分析 | CASE 内原图 | 02 基础数据 CSV |
 |---|---|---|---|---|
 | 14-CASE-0001 | [MULTIPURPOSE-MODULE-FOR-INFORMAL-WORKERS：手稿型信息图形](./CASE-0001-MULTIPURPOSE-MODULE-FOR-INFORMAL-WORKERS：手稿型信息图形/00-案例概览与原图来源.md) | [案例1分析.md](../案例1分析.md) | [原图](./CASE-0001-MULTIPURPOSE-MODULE-FOR-INFORMAL-WORKERS：手稿型信息图形/MULTIPURPOSE-MODULE-FOR-INFORMAL-WORKERS：手稿型信息图形.png) | **待从原图复原 CSV** |
-| 14-CASE-0002 | [别留一片空白给母亲](./CASE-0002-别留一片空白给母亲/00-案例概览与原图来源.md) | [案例2分析.md](../案例2分析.md) | [原图](../案例2图片.webp)（待上传） | 无可靠定量源数据，不生成 CSV |
+| 14-CASE-0002 | [别留一片空白给母亲](./CASE-0002-别留一片空白给母亲/00-案例概览与原图来源.md) | [案例2分析.md](../案例2分析.md) | [原图](./CASE-0002-别留一片空白给母亲/别留一片空白给母亲.webp) | 无可靠定量源数据，不生成 CSV |
 
 **本类现有 2 套 CASE 档案。** 每个案例按 `00–05、08` 分工，`06 ISOTYPE / 07 Gestalt` 仅在适用时创建；`09` 仅提供空白过程记录模板，真实日志后续补录。
 
