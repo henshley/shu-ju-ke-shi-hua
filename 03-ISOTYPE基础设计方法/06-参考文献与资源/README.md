@@ -45,3 +45,12 @@
 
 - 用户提供的《Milan Warming》原图，图面署名 Elia Bozzato、Politecnico di Milano、2012–2013 学年、Density Design / Design Research Lab；原作者项目页和逐项统计来源尚未核实。
 - [CASE-0007 案例档案](../04-案例研究/CASE-0007-米兰空气污染/README.md)：现代图画统计图符语义、数量核验、时间结构与未核实事项。原图归档待补充，不将方法参考文献当作该海报原始统计来源。
+
+## 现代图符语言应用补充：CASE-0008｜爱因斯坦生平时间轴
+
+- [Funders and Founders / Adioma — How Albert Einstein Started – Infographic Biography](https://fundersandfounders.com/how-einstein-started-infographic/)：发布文章与传记资料来源。
+- [Behance 作品页](https://www.behance.net/gallery/22452899/How-Albert-Einstein-Started-Infographic)：项目发表信息。
+- [TwistedSifter 公开预览](https://twistedsifter.com/2016/02/how-einstein-went-from-lazy-dog-to-nobel-prize-winner/)：同一作品的公开图像及设计者信息。
+- [AMNH — Einstein in Time](https://www.amnh.org/explore/ology/physics/einstein-in-time2)：用于核对生平相关的部分科学节点，而非证明作品图符规则。
+
+以上是现代应用及独立事实核对资源，不列作历史 ISOTYPE 原始文献。[案例分析](../04-案例研究/CASE-0008-爱因斯坦生平时间轴/README.md)。
