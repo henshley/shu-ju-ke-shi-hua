@@ -27,3 +27,10 @@
 - 不复制受版权保护的图像到仓库；可以链接官方馆藏或项目页面。
 - 若只阅读摘要，应注明“依据摘要”，不要写成已阅读全文。
 - 资料中出现的历史实践不自动等于现代设计规范；需要结合数据准确性与受众测试重新判断。
+
+## CASE-0005 专题资料
+
+- [《Gesellschaft und Wirtschaft》公开扫描（Chart 25）](https://josefchladek.com/book/otto-neurath-gerd-arntz-gesellschaft-und-wirtschaft-bildstatistisches-elementarwerk)：核对原作图号、图面及图例。
+- [David Rumsey Historical Map Collection（检索号 14080.028）](https://www.davidrumsey.com/luna/servlet/view/all/what/Military/Data%2BVisualization?cic=RUMSEY~8~1&os=0&pgs=50&sort=Pub_Date)：核对馆藏条目、作品名称和图表主题。
+- [Gerd Arntz Web Archive — Statistics](https://www.gerdarntz.org/content/gerd-arntz.html)：核对图册与团队背景。
+- [CASE-0005 案例档案](../04-案例研究/CASE-0005-古代与中世纪军队规模/README.md)：图面分析、方法提炼和未核实事项。

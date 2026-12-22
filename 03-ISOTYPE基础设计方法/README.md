@@ -69,4 +69,4 @@ ISOTYPE（International System of Typographic Picture Education，国际图画�
 
 ## 七、历史案例的独立索引
 
-[4 份已整理的 ISOTYPE 历史研究案例](./04-案例研究/00-案例研究索引.md)，均有原始资料链接；仓库未擅自复制馆藏图片。
+[5 份已整理的 ISOTYPE 历史研究案例](./04-案例研究/00-案例研究索引.md)，均有原始资料链接；CASE-0005 嵌入同一原作的公开预览，未另行复制馆藏扫描件。下一案例编号为 CASE-0006。
