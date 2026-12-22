@@ -1,8 +1,8 @@
 # CASE-0009｜世界人口图表与 Neurath 书籍封面（Mächte der Erde，1930）
 
-![CASE-0009 原图：Otto Neurath — The Language of the Global Polis 封面](https://s.turbifycdn.com/aah/artbook/otto-neurath-99.jpg)
+![CASE-0009 原图：Otto Neurath — The Language of the Global Polis 封面](./案例图片.png)
 
-*原图：[公开书目及封面来源（ARTBOOK，2008 年精装版）](https://www.artbook.com/9789056623500.html)。用户供图的上方书名、作者与出版标识和下方人口图符构图是本次分析的主要依据。封面预览来自出版物公开页面，非用户附件原始文件。*
+*原图：[公开书目及封面来源（ARTBOOK，2008 年精装版）](https://www.artbook.com/9789056623500.html)。用户供图的上方书名、作者与出版标识和下方人口图符构图是本次分析的主要依据。上图为用户提供的 PNG 原图，原始文件已归档于本案例目录。*
 
 ## 1. 案例背景
 
@@ -13,11 +13,9 @@
 - **原作团队：** Otto Neurath 与维也纳图画统计团队；本图具体人员分工未核实，不将书籍作者当作原图设计者
 - **信息主题：** 原图以各政治实体的人口规模及内部群体构成为主题；封面将历史图画统计变为介绍 Neurath 的视觉识别入口
 - **目标受众：** 原图面向公众视觉教育；封面面向设计、建筑、社会思想与城市研究读者
-- **图片与使用边界：** 封面及原图由公开出版／馆藏页面预览嵌入，仅供案例研究；不据此宣称获得图片再分发授权
+- **图片与使用边界：** 封面使用用户提供的 PNG 原图；完整历史图表保留馆藏档案链接，仅供案例研究，不据此宣称获得图片再分发授权
 
 ## 2. 原图可核实的编码说明
-
-![CASE-0009 原作核验图：Mächte der Erde（1930，第23图）](https://media.davidrumsey.com/MediaManager/srvr?mediafile=%2FSize3%2FRUMSEY~8~1%2F185%2F14080026.jpg)
 
 *原作核验图：[David Rumsey Historical Map Collection，14080.026](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~325169~90094121:Machte-der-Erde---Powers-of-the-Ear)。原作的排列标签、单位说明和完整边界可补足封面裁切造成的信息缺失。*
 
@@ -118,4 +116,4 @@
 - [ARTBOOK — Otto Neurath: The Language of the Global Polis（2008）](https://www.artbook.com/9789056623500.html)：精装版书目及封面公开预览。
 - [nai010 Publishers — Otto Neurath paperback edition](https://www.nai010.com/en/product/otto-neurath-paperback-edition/)：2011 年平装版书目信息、主题及设计署名。
 
-**图片状态：** 用户附件原始字节未能直接同步；本页嵌入有出处的同一书名封面公开预览及对应完整原始图表，二者均保留来源链接，未在仓库中复制未确认许可的图像文件。
+**图片状态：** 用户提供的 PNG 封面原图已按原始字节归档为 `案例图片.png`，正文通过相对路径直接显示。完整历史图表保留馆藏档案链接供核验，不再嵌入可能失效的外链图片。
