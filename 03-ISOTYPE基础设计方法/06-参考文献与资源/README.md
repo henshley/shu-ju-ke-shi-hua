@@ -54,3 +54,11 @@
 - [AMNH — Einstein in Time](https://www.amnh.org/explore/ology/physics/einstein-in-time2)：用于核对生平相关的部分科学节点，而非证明作品图符规则。
 
 以上是现代应用及独立事实核对资源，不列作历史 ISOTYPE 原始文献。[案例分析](../04-案例研究/CASE-0008-爱因斯坦生平时间轴/README.md)。
+
+## 案例补充：CASE-0009｜世界人口图表与 Neurath 书籍封面
+
+- [David Rumsey Historical Map Collection — Mächte der Erde（1930，第 23 图）](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~325169~90094121:Machte-der-Erde---Powers-of-the-Ear)：原作图符、单位及馆藏编号 14080.026。
+- [Ihara — Gesellschaft und Wirtschaft 研究文献（第 8 页）](https://www.isotyperevisited.org/Ihara_Society_and_Economy.pdf#page=8)：历史图册及人口图符分类。
+- [nai010 Publishers — Otto Neurath paperback edition](https://www.nai010.com/en/product/otto-neurath-paperback-edition/)；[ARTBOOK — 2008 精装版](https://www.artbook.com/9789056623500.html)：封面再应用与书目信息。
+
+[查看案例分析](../04-案例研究/CASE-0009-世界人口图表与Neurath书籍封面/README.md)。
