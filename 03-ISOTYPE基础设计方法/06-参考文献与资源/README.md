@@ -34,3 +34,9 @@
 - [David Rumsey Historical Map Collection（检索号 14080.028）](https://www.davidrumsey.com/luna/servlet/view/all/what/Military/Data%2BVisualization?cic=RUMSEY~8~1&os=0&pgs=50&sort=Pub_Date)：核对馆藏条目、作品名称和图表主题。
 - [Gerd Arntz Web Archive — Statistics](https://www.gerdarntz.org/content/gerd-arntz.html)：核对图册与团队背景。
 - [CASE-0005 案例档案](../04-案例研究/CASE-0005-古代与中世纪军队规模/README.md)：图面分析、方法提炼和未核实事项。
+
+## CASE-0006 专题资料
+
+- [Isotype Revisited — Health, knowledge and modern man](https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php)：1939 年 Compton 百科全书合作、制作组织及原作地图。
+- [South America — Use of Land 原图公开预览](https://isotyperevisited.org/Compton_South_America.jpg)：地图图例、地理符号、页码和署名核对。
+- [CASE-0006 案例档案](../04-案例研究/CASE-0006-南美洲土地利用/README.md)：类别定位、面域纹样、非定量专题地图与资料边界。
