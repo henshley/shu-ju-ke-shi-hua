@@ -40,3 +40,8 @@
 - [Isotype Revisited — Health, knowledge and modern man](https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php)：1939 年 Compton 百科全书合作、制作组织及原作地图。
 - [South America — Use of Land 原图公开预览](https://isotyperevisited.org/Compton_South_America.jpg)：地图图例、地理符号、页码和署名核对。
 - [CASE-0006 案例档案](../04-案例研究/CASE-0006-南美洲土地利用/README.md)：类别定位、面域纹样、非定量专题地图与资料边界。
+
+## CASE-0007 专题资料
+
+- 用户提供的《Milan Warming》原图，图面署名 Elia Bozzato、Politecnico di Milano、2012–2013 学年、Density Design / Design Research Lab；原作者项目页和逐项统计来源尚未核实。
+- [CASE-0007 案例档案](../04-案例研究/CASE-0007-米兰空气污染/README.md)：现代图画统计图符语义、数量核验、时间结构与未核实事项。原图归档待补充，不将方法参考文献当作该海报原始统计来源。
