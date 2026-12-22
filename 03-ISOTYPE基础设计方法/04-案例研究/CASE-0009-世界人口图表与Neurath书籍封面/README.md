@@ -1,27 +1,25 @@
-# CASE-0009｜《Otto Neurath: The Language of the Global Polis》封面与《Mächte der Erde》人口图表（历史图符再应用）
+# CASE-0009｜世界人口图表与 Neurath 书籍封面（Mächte der Erde，1930）
+
+![CASE-0009 原图：Otto Neurath — The Language of the Global Polis 封面](https://s.turbifycdn.com/aah/artbook/otto-neurath-99.jpg)
+
+*原图：[公开书目及封面来源（ARTBOOK，2008 年精装版）](https://www.artbook.com/9789056623500.html)。用户供图的上方书名、作者与出版标识和下方人口图符构图是本次分析的主要依据。封面预览来自出版物公开页面，非用户附件原始文件。*
 
 ## 1. 案例背景
 
-| 项目 | 说明 |
-|---|---|
-| 案例编号 | CASE-0009 |
-| 研究对象 | 用户提供的《Otto Neurath: The Language of the Global Polis》封面；下半部取用历史人口图画统计《Mächte der Erde》（世界各主要政治实体，英译 Powers of the Earth）的局部 |
-| 封面书目 | Nader Vossoughian 著，NAi Publishers；精装版 2008 年，平装版 2011 年，用户图未显示版本信息，故不确定具体版次。出版社平装页标注设计为 Joseph Plateau |
-| 原作资料 | 《Gesellschaft und Wirtschaft》（《社会与经济图册》）第 23 图，1930 年；维也纳社会与经济博物馆制作，为莱比锡 Bibliographisches Institut 编制；馆藏检索号 14080.026 |
-| 原作团队 | Otto Neurath 与维也纳图画统计团队；本图具体人员分工未核实，不将书籍作者当作原图设计者 |
-| 信息主题 | 原图以各政治实体的人口规模及内部群体构成为主题；封面将历史图画统计变为介绍 Neurath 的视觉识别入口 |
-| 目标受众 | 原图面向公众视觉教育；封面面向设计、建筑、社会思想与城市研究读者 |
-| 图片与使用边界 | 封面及原图由公开出版／馆藏页面预览嵌入，仅供案例研究；不据此宣称获得图片再分发授权 |
+- **案例编号：** CASE-0009
+- **研究对象：** 用户提供的《Otto Neurath: The Language of the Global Polis》封面；下半部取用历史人口图画统计《Mächte der Erde》（世界各主要政治实体，英译 Powers of the Earth）的局部
+- **封面书目：** Nader Vossoughian 著，NAi Publishers；精装版 2008 年，平装版 2011 年，用户图未显示版本信息，故不确定具体版次。出版社平装页标注设计为 Joseph Plateau
+- **原作资料：** 《Gesellschaft und Wirtschaft》（《社会与经济图册》）第 23 图，1930 年；维也纳社会与经济博物馆制作，为莱比锡 Bibliographisches Institut 编制；馆藏检索号 14080.026
+- **原作团队：** Otto Neurath 与维也纳图画统计团队；本图具体人员分工未核实，不将书籍作者当作原图设计者
+- **信息主题：** 原图以各政治实体的人口规模及内部群体构成为主题；封面将历史图画统计变为介绍 Neurath 的视觉识别入口
+- **目标受众：** 原图面向公众视觉教育；封面面向设计、建筑、社会思想与城市研究读者
+- **图片与使用边界：** 封面及原图由公开出版／馆藏页面预览嵌入，仅供案例研究；不据此宣称获得图片再分发授权
 
-![《Otto Neurath: The Language of the Global Polis》封面公开预览](https://s.turbifycdn.com/aah/artbook/otto-neurath-99.jpg)
+## 2. 原图可核实的编码说明
 
-**图 1｜封面。** [公开书目及封面来源（ARTBOOK，2008 年精装版）](https://www.artbook.com/9789056623500.html)。用户供图的上方书名、作者与出版标识和下方人口图符构图是本次分析的主要依据。封面预览来自出版物公开页面，非用户附件原始文件。
+![CASE-0009 原作核验图：Mächte der Erde（1930，第23图）](https://media.davidrumsey.com/MediaManager/srvr?mediafile=%2FSize3%2FRUMSEY~8~1%2F185%2F14080026.jpg)
 
-![《Mächte der Erde》1930 年第23图完整馆藏预览](https://media.davidrumsey.com/MediaManager/srvr?mediafile=%2FSize3%2FRUMSEY~8~1%2F185%2F14080026.jpg)
-
-**图 2｜用于统计核验的原作。** [David Rumsey Historical Map Collection，14080.026](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~325169~90094121:Machte-der-Erde---Powers-of-the-Ear)。原作的排列标签、单位说明和完整边界可补足封面裁切造成的信息缺失。
-
-## 2. 可核实编码说明
+*原作核验图：[David Rumsey Historical Map Collection，14080.026](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~325169~90094121:Machte-der-Erde---Powers-of-the-Ear)。原作的排列标签、单位说明和完整边界可补足封面裁切造成的信息缺失。*
 
 - **原图单位：** 馆藏题录及完整图底部说明，每个完整人物图符对应 2,500 万人（25 million people）。人物重复是数量编码，非单个图符面积编码。该规则仅用于完整原作，不能用封面中被裁掉的行或图符数推算区域人口。
 - **数据变量：** 政治实体或地域（分类字段）、人口数量（定量字段）、按当时历史分类方式组织的人群类别（定性字段）。原图颜色与限定服饰共同区分群体，横线分行、竖线分隔政治实体或局部归属。
