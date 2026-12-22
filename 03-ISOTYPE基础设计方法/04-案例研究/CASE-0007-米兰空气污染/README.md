@@ -1,9 +1,8 @@
 # CASE-0007｜米兰空气污染（Milan Warming，2012–2013）
 
-<!-- 原图上传占位：将用户提供的原始 WebP（b48d86bb21887eecdc66e5d390411dd.webp）上传为本目录的 案例图片.webp 后，此处自动显示。 -->
 ![CASE-0007 原图：Milan Warming](./案例图片.webp)
 
-*原图：用户提供的《Milan Warming》海报。图面署名 Elia Bozzato，Politecnico di Milano，2012–2013 学年；原图未修改。当前图片字节尚未成功取得并上传，以上为待补齐的相对路径，原作者项目的公开图片地址及再发布许可尚未核实。*
+*原图：用户提供的《Milan Warming》海报。图面署名 Elia Bozzato，Politecnico di Milano，2012–2013 学年；原图未修改。原图已按用户提供的文件归档，图像来源及版权归属见原作署名；原作者项目公开地址及再发布许可未独立核实。*
 
 ## 1. 案例背景
 
@@ -114,4 +113,4 @@
 - [Isotype Revisited — Introduction](https://isotyperevisited.org/2012/08/introduction.php)：传统 ISOTYPE 的方法界定，用于研究参照，并非本海报的数据来源。
 - [Pedersen — Behind Isotype Charts](https://doi.org/10.34944/dspace/5935)：数量转译与精度问题的方法参照，并非本海报的数据来源。
 
-**图片状态：** 用户提供的 WebP 原图暂未能取得用于 GitHub 上传的二进制文件；上方已预置相对 Markdown 图片路径。待取得具备上传许可的原图并命名为 `案例图片.webp` 放入本目录，即可直接显示；不使用其他作品替代，不把未核实的图片网址写作原图地址。
+**图片状态：** 已将用户提供的 WebP 原图以 `案例图片.webp` 归档至本案例目录，并通过相对路径直接嵌入 Markdown；图片未修改。
