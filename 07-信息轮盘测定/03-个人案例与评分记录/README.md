@@ -7,6 +7,7 @@
 | 编号 | 我自己的案例/项目 | 原图或设计稿 | 人工评分记录 | 认知测试证据 | 完成状态 |
 |---|---|---|---|---|---|
 | CASE-0001 | [It's okay to be okay：疫情期间的积极情绪](./CASE-0001-It's-okay-to-be-okay/08-信息轮盘测定.md) | [原图（Library）](https://chatgpt.com/library?file_id=libfile_4e61a67979108191b91d7c96a1e00db3&account_id=personal) | [原始 Excel（Library）](https://chatgpt.com/library?file_id=libfile_432c4519d4f481919a5c7faca5f46b83&account_id=personal)，涂格数值待核验 | 未执行 | **文字诊断已归档** |
+| CASE-0002 | [德国披萨消费报告](./CASE-0002-德国披萨消费报告/08-信息轮盘测定.md) | [原图（Library）](https://chatgpt.com/library?file_id=libfile_f0055624aee08191b51d3f40310d87a2&account_id=personal) | AI 建议分值及依据已归档，待人工复核 | 未执行 | **文字诊断及参考评分已归档** |
 
 ## 新增案例应包含什么？
 
