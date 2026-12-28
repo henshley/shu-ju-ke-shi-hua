@@ -1,0 +1,20 @@
+﻿record_id,node_id,parent_id,level,name,function,parameter,value,unit,evidence_status,source_reference
+001,P0,,0,Nintendo Switch,整机,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+002,M1,P0,1,屏幕模块,显示,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+003,M2,P0,1,散热系统,散热,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+004,M3,P0,1,主板模块,运算与存储,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+005,M4,P0,1,音频模块,音频,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+006,M5,P0,1,供电系统,供电,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+007,M6,P0,1,控制器模块,操作,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+008,C1,M3,2,处理器,运算,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+009,C2,M3,2,存储组件,存储,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+010,C3,M2,2,风扇,散热,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+011,C4,M5,2,电池,供电,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+012,C5,M6,2,按键,输入,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+013,C6,M6,2,传感器,感测,,,,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+014,A1,M1,2,屏幕参数,显示,屏幕对角线,6.2,英寸,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+015,A2,M1,2,屏幕参数,显示,分辨率宽,1280,像素,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+016,A3,M1,2,屏幕参数,显示,分辨率高,720,像素,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+017,A4,M3,2,存储参数,存储,内置存储,32,GB,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+018,A5,M3,2,存储参数,存储,microSD最高容量,2,TB,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp
+019,A6,C4,3,电池参数,供电,电池容量,4310,mAh,既有分析的图面结构归纳,./Nintendo-Switch-游戏机：产品结构示意信息图.webp

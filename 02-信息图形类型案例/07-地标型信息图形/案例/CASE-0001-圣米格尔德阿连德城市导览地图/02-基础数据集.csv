@@ -1,0 +1,65 @@
+﻿record_id,feature_type,label,geometry_type,evidence_status,source_reference
+001,景点清单,Parroquia de San Miguel Arcángel,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+002,景点清单,Templo de San Rafael (Santa Escuela),点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+003,景点清单,Templo de San Francisco,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+004,景点清单,Templo de la Inmaculada Concepción,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+005,景点清单,Templo de San Juan de Dios,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+006,景点清单,Templo del Oratorio (San Felipe Neri),点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+007,景点清单,Templo de Nuestra Señora de la Salud,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+008,景点清单,Templo de Santa Ana,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+009,景点清单,Museo Casa de Allende,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+010,景点清单,Casa del Mayorazgo de la Canal,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+011,景点清单,Teatro Angela Peralta,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+012,景点清单,Centro Cultural Ignacio Ramírez “El Nigromante”,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+013,景点清单,Biblioteca Pública,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+014,景点清单,Instituto Allende,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+015,景点清单,Mercado Ignacio Ramírez,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+016,景点清单,Mercado de San Juan de Dios,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+017,景点清单,Casa de la Cultura “Chorro”,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+018,景点清单,Antiguo Palacio Municipal,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+019,景点清单,Museo del Juguete Popular Mexicano,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+020,景点清单,Jardín Principal,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+021,景点清单,Plaza Cívica,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+022,景点清单,Parque Benito Juárez,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+023,景点清单,Paseo del Chorro,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+024,景点清单,Charco del Ingenio,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+025,景点清单,Plaza de Toros,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+026,景点清单,Museo de la Máscara,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+027,景点清单,Cañada de la Virgen,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+028,景点清单,Templo de San Antonio de Padua,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+029,景点清单,Parque Zeferino,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+030,景点清单,Antiguo Panteón de San Juan de Dios,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+031,景点清单,Cementerio de Nuestra Señora Guadalupe,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+032,街区,MEXIQUITO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+033,街区,GUADALUPE,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+034,街区,INDEPENDENCIA,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+035,街区,SANTA JULIA,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+036,街区,SAN RAFAEL,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+037,街区,OLIMPO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+038,街区,NUEVO PROGRESO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+039,街区,SAN ANTONIO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+040,街区,GUADIANA,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+041,街区,ALLENDE,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+042,街区,LA LEJONA,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+043,街区,OJO DE AGUA,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+044,街区,VALLE DEL MAÍZ,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+045,街区,EL PARAÍSO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+046,街区,ATASCADERO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+047,街区,BALCONES,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+048,街区,AZTECA,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+049,服务设施图例,Gasolinera,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+050,服务设施图例,Centro Comercial,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+051,服务设施图例,Mirador,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+052,服务设施图例,Aeropuerto,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+053,服务设施图例,Balneario,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+054,服务设施图例,Estacionamiento,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+055,服务设施图例,Central de Autobuses,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+056,服务设施图例,Baños Públicos,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+057,城市出口,Dolores Hidalgo,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+058,城市出口,Guanajuato/León,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+059,城市出口,Querétaro/CDMX,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+060,城市出口,Celaya,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+061,绿地,CAMPO DE GOLF VENTANAS DE SAN MIGUEL,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+062,绿地,CAMPO DE GOLF EL MALANQUÍN,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+063,绿地,CAMPO DE GOLF ZIRÁNDARO,面,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg
+064,外围景点,SANTUARIO DE ATOTONILCO,点,原图转录／原图内容归纳,./圣米格尔德阿连德城市导览地图.jpg

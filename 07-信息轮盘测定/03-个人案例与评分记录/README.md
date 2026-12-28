@@ -6,8 +6,8 @@
 
 | 编号 | 我自己的案例/项目 | 原图或设计稿 | 人工评分记录 | 认知测试证据 | 完成状态 |
 |---|---|---|---|---|---|
-| CASE-0001 | [It's okay to be okay：疫情期间的积极情绪](./CASE-0001-It's-okay-to-be-okay/08-信息轮盘测定.md) | [原图（Library）](https://chatgpt.com/library?file_id=libfile_4e61a67979108191b91d7c96a1e00db3&account_id=personal) | [原始 Excel（Library）](https://chatgpt.com/library?file_id=libfile_432c4519d4f481919a5c7faca5f46b83&account_id=personal)，涂格数值待核验 | 未执行 | **文字诊断已归档** |
-| CASE-0002 | [德国披萨消费报告](./CASE-0002-德国披萨消费报告/08-信息轮盘测定.md) | [原图（Library）](https://chatgpt.com/library?file_id=libfile_f0055624aee08191b51d3f40310d87a2&account_id=personal) | AI 建议分值及依据已归档，待人工复核 | 未执行 | **文字诊断及参考评分已归档** |
+| CASE-0001 | [It's okay to be okay：疫情期间的积极情绪](./CASE-0001-It's-okay-to-be-okay/08-信息轮盘测定.md) | [原图](./CASE-0001-It's-okay-to-be-okay/案例原图.webp) | [原 Excel](./CASE-0001-It's-okay-to-be-okay/1图信息轮盘人工量化评分表.xlsx)；[人工评分 CSV](./CASE-0001-It's-okay-to-be-okay/08-信息轮盘人工量化评分表.csv) | 未执行 | **已完成图面诊断与人工评分** |
+| CASE-0002 | [德国披萨消费报告](./CASE-0002-德国披萨消费报告/08-信息轮盘测定.md) | [原图](./CASE-0002-德国披萨消费报告/案例原图.webp) | [人工评分 CSV](./CASE-0002-德国披萨消费报告/08-信息轮盘人工量化评分表.csv)（2026-12-29 本人确认） | 未执行 | **已完成图面诊断与人工评分** |
 
 ## 新增案例应包含什么？
 
@@ -21,7 +21,7 @@
 └── CASE-XXXX-本人案例名称/           ← 真实案例产生后建立
     ├── 00-案例与来源.md             ← 原图/项目的相对链接、作者、出处与许可
     ├── 08-信息轮盘测定.md           ← 按本库 01 模板填写的实际诊断
-    ├── 人工评分.csv                 ← 实际由人填写的双侧评分
+    ├── 08-信息轮盘人工量化评分表.csv                 ← 实际由人填写的双侧评分
     └── 受众测试记录.md             ← 仅在实际开展眼动/走查/理解和记忆实验时创建
 ```
 
